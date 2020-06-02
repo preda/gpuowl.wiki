@@ -1,5 +1,3 @@
-# PRP-Proof File Format Specification
-
 GpuOwl can generate and verify PRP-Proofs that are persisted in a file. To enable proof generation/verification by other software beyond GpuOwl, here is the spec of the proof file format.
 
 |Proof file|
@@ -28,4 +26,4 @@ The *header* ends with a single \n character, and is followed immediately by N+1
 
 A *residue* is a value modulo the Mersenne candidate 2<sup>E</sup>-1. As such, a residue has exactly E bits. A residue is stored as a sequence of 32-bit little-endian *words*, with the least significant word first. The number of words of a residue is (E-1)/32+1, and is stored on ((E-1)/32+1)*4 bytes. 
 
-The first residue is called *B* and is the PRP residue at iteration *topK*. The next N residues are called *middles*, denoted M[0]...M[N-1]. More details about the meaning of these residues is found in [Proof Verification](Proof Verification).
+The first residue is called *B* and is the PRP residue at iteration *topK*. The next N residues are called *middles*, denoted M[0]...M[N-1]. More details about the meaning of these residues is found in [[Proof Verification|Proof Verification]].
