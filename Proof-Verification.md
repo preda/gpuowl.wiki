@@ -34,9 +34,7 @@ A<sup>2<sup>k</sup></sup> == B
 
 The bulk of the work of proof verification consists in these PRP iterations. We see the effect of the proof power N on the verification cost -- each increment of the power halves the verification cost.
 
-### 4. Composite or Probable-Prime?
-The previous steps allow to verify that the PRP residue at iteration topK is indeed equal to the first residue stored in the proof file (called "B" in the [[proof file format|PRProof File Spec#the-residues]]. We still need to decide whether the outcome of the PRP test for the exponent E was *composite* or *probable prime*.
+### 4. Composite or Probable-prime?
+The previous steps allow to verify that the PRP residue at iteration topK is indeed equal to the first residue stored in the proof file (called "B" in the [[proof file format|PRProof File Spec#the-residues]]). We still need to decide whether the outcome of the [[PRP test|PRP-test-for-Mersenne-numbers]] for exponent E was *composite* or *probable prime*.
 
-
-
-
+According to the [[PRP test|PRP-test-for-Mersenne-numbers]], for a *probable prime*, the residue at iteration E must be equal to 9, so the residue at iteration topK must be equal to 9<sup>2<sup>topK-E</sup></sup>; otherwise (if that equality doesn't hold) the outcome of the test is *composite*.
