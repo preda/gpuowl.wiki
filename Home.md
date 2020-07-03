@@ -6,7 +6,7 @@ Because the server can't trust either the correctness of a result (which may be 
 
 The Lucas-Lehmer test is able to establish the primality of a Mersenne candidate (deciding between composite and prime) while the PRP test is able to establish only the compositeness of a candidate (deciding between composite and *probable prime*). OTOH the PRP test can be validated during its execution, which offers strong protection against hardware and software errors thus represents a major advantage over the LL test. In the following we're going to focus exclusivelly on the PRP test (and ignore the LL test).
 
-Recently, the [[research on VDF (Verifiable Delay Functions)|https://vdfresearch.org/]] raised the possibility of a compact *proof* of a PRP result, see in particular [[Wesolowski's paper|https://eprint.iacr.org/2018/623.pdf].
+Recently, the [[research on VDF (Verifiable Delay Functions)|https://vdfresearch.org/]] raised the possibility of a compact *proof* of a PRP result, see in particular [[Pietrzak's paper|https://eprint.iacr.org/2018/623.pdf].
 
 In the PRP-proof setup, the tester, in addition to running the PRP test, is also constructing a proof of the PRP result. The proof can later be verified by an independent verifier with only a fraction of the cost of running the PRP test again. The verification of the proof can be seen as a cheap *double-check* of the PRP test.
 
