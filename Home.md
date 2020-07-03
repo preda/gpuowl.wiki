@@ -10,4 +10,4 @@ Recently, the [[research on VDF (Verifiable Delay Functions)|https://vdfresearch
 
 In the PRP-proof setup, the tester, in addition to running the PRP test, is also constructing a proof of the PRP result. The proof can later be verified by an independent verifier with only a fraction of the cost of running the PRP test again. The verification of the proof can be seen as a cheap *double-check* of the PRP test.
 
-See more details about the [[proof file format|PRProof-File-Spec]] and the [[proof verification algorithm|Proof-Verification]].
+See more details about the [[proof file format|PRP-Proof-File-Spec]] and the [[proof verification algorithm|Proof-Verification]].
