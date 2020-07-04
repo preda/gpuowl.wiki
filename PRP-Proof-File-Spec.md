@@ -20,4 +20,4 @@ The first residue is called *B* and is the PRP residue at iteration *topK*. The 
 
 The proof covers the iteration range up to iteration *topK* -- it allows to verify the correctness of the residue at topK (B). The implicit value *topK* is the lowest multiple of 2^POWER that is larger than E.
 
-[[/proof/216091-9.proof|An example proof file]] is provided.
+[[An example proof file|/proof/216091-9.proof]] is provided.
