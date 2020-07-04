@@ -14,8 +14,8 @@ This ASCII header is immediately followed by a number of binary residues, in tot
 ## The residues
 The *header* section is followed immediately by N+1 (where N is the proof power) binary residues without separators.
 
-A *residue* is a value modulo the Mersenne candidate 2<sup>E</sup>-1. As such, a residue has exactly E bits. A residue is stored as a sequence of 32-bit little-endian *words*, with the least significant word first. The number of words of a residue is (E-1)/32+1, and is stored on ((E-1)/32+1)*4 bytes. 
+A *residue* is a value modulo the Mersenne candidate 2<sup>E</sup>-1. As such, a residue has exactly E bits. A residue is stored as a sequence of bytes starting with the least-significant byte. The number of bytes of a residue is (E-1)/8+1.
 
 The first residue is called *B* and is the PRP residue at iteration *topK*. The next N residues are called *middles*, denoted M[0]...M[N-1]. More details about the meaning of these residues is found in [[Proof Verification|Proof Verification]].
 
-The proof covers the iteration range up to iteration *topK* -- it allows to verify the correctness of the residue at topK (B). The implicit value *topK* is equal to (E/1024 + 1)*1024, i.e. topK is the lowest multiple of 1024 that is larger than E.
+The proof covers the iteration range up to iteration *topK* -- it allows to verify the correctness of the residue at topK (B). The implicit value *topK* is the lowest multiple of 2^POWER that is larger than E.
