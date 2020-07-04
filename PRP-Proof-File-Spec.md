@@ -19,3 +19,5 @@ A *residue* is a value modulo the Mersenne candidate 2<sup>E</sup>-1. As such, a
 The first residue is called *B* and is the PRP residue at iteration *topK*. The next N residues are called *middles*, denoted M[0]...M[N-1]. More details about the meaning of these residues is found in [[Proof Verification|Proof Verification]].
 
 The proof covers the iteration range up to iteration *topK* -- it allows to verify the correctness of the residue at topK (B). The implicit value *topK* is the lowest multiple of 2^POWER that is larger than E.
+
+[[/proof/216091-9.proof|An example proof file]] is provided.
