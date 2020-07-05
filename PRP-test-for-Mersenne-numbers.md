@@ -1,6 +1,6 @@
 The [[Great Internet Mersenne Prime Search|http://www.mersenne.org/]] is searching for new largest prime numbers. 
 
-A Mersenne candidate (which may be prime or not) is of the form M(E)=2<sup>E</sup>-1 where the exponent *E* is a prime number itself. For example, the largest prime number known right now is 2<sup>282'589'933</sup>-1 discovered in 2018.
+A Mersenne candidate (which may be prime or not) is of the form M(E)=2<sup>E</sup>-1 where the exponent *E* is a prime number itself. For example, the largest prime number known right now is 2<sup>82'589'933</sup>-1 discovered in 2018.
 
 The [[Fermat primality test|https://en.wikipedia.org/wiki/Fermat_primality_test]] is a probabilistic test to determine whether a number is a probable prime. For Mersenne candidates a common choice for the base is 3. The Fermat test would then check whether:
 3<sup>p-1</sup> =?= 1
